@@ -1,0 +1,11 @@
+Komut: python -m unittest -v test_algorithms.py
+
+test_greedy_counterexample ... ok
+test_known_example ... ok
+test_memoization_handles_one_thousand_items ... ok
+test_one_hundred_random_instances ... ok
+
+Ran 4 tests
+OK
+
+100 rastgele örnekte Backtracking, Memoization ve Tabulation sonuçları Brute Force ile karşılaştırılmıştır.
