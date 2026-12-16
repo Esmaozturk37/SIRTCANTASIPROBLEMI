@@ -12,9 +12,13 @@ Bu projede 0/1 Sırt Çantası Problemi farklı algoritma yaklaşımlarıyla ele
 ## Klasörler
 
 - `02_Kaynak_Kodlar/`: Algoritmalar, testler ve deney betikleri.
-- `03_Deneysel_Sonuclar/CSVLER/`: Deneylerden elde edilen CSV tabloları.
-- `04_Test_Sonuclari/`: Test ve örnek çalışma çıktıları.
+- `01_Rapor/`: Nihai raporun GitHub üzerinde okunabilir özeti.
+- `02_Kaynak_Kodlar/`: Algoritmalar, testler ve deney betikleri.
+- `03_Deneysel_Sonuclar/`: Deney sonuçlarının açıklaması ve gerçek hayat karşılaştırması.
+- `04_Test_Sonuclari/`: Test ve gerçek hayat örneği çıktıları.
 - `SIRTCANTASIPROBLEMI.zip`: Önceki teslim arşivi.
+
+**Not:** Biçimlendirilmiş Word raporu, Excel çalışma kitabı, grafik PNG dosyaları ve ham deney CSV'leri bu GitHub güncellemesinde henüz eklenmedi. Bunların ZIP tesliminden yerel Git deposuna aktarılıp ayrıca commit/push edilmesi gerekiyor.
 
 ## Kurulum
 
