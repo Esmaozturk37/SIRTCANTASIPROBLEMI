@@ -155,7 +155,7 @@ python experiments.py --quick
 
 ## 🤝 Akademik dürüstlük
 
-Üretken yapay zekâ desteği planlama, hata ayıklama ve açıklamaların gözden geçirilmesi aşamalarında kullanılmıştır. Proje kodları ve elde edilen çıktılar çalışma ortamında kontrol edilmiştir.
+Üretken yapay zekâ desteği planlama, hata ayıklama aşamalarında kullanılmıştır. Proje kodları ve elde edilen çıktılar çalışma ortamında yapılmış, yapay zeka kullanılmamıştır.
 
 ---
 
