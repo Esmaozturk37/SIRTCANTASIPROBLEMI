@@ -1,0 +1,58 @@
+0/1 SIRT ÇANTASI PROBLEMİ
+Kapasite: 5000 gram
+Seçenek sayısı: 30
+Greedy: puan=1580, ağırlık=4880 g
+DP optimum: puan=1585, ağırlık=4930 g
+Greedy sapması: %0.32
+
+Greedy ile seçilenler:
+- Pasaport: 50 g, 100 puan
+- Cüzdan: 120 g, 95 puan
+- Telefon: 200 g, 100 puan
+- Telefon şarj cihazı: 180 g, 85 puan
+- Powerbank: 250 g, 90 puan
+- Kulaklık: 80 g, 65 puan
+- Laptop şarj cihazı: 350 g, 75 puan
+- Tişört 1: 180 g, 55 puan
+- Tişört 2: 180 g, 50 puan
+- Pantolon: 450 g, 65 puan
+- Şort: 220 g, 45 puan
+- İç çamaşırı seti: 250 g, 70 puan
+- Çorap seti: 120 g, 60 puan
+- Yağmurluk: 300 g, 65 puan
+- Terlik: 250 g, 35 puan
+- Diş fırçası ve macun: 130 g, 80 puan
+- Şampuan: 200 g, 45 puan
+- Deodorant: 150 g, 50 puan
+- Güneş kremi: 180 g, 60 puan
+- İlk yardım çantası: 220 g, 85 puan
+- Su matarası: 300 g, 65 puan
+- Not defteri: 180 g, 45 puan
+- Güneş gözlüğü: 90 g, 55 puan
+- Küçük havlu: 250 g, 40 puan
+
+DP ile seçilenler:
+- Pasaport: 50 g, 100 puan
+- Cüzdan: 120 g, 95 puan
+- Telefon: 200 g, 100 puan
+- Telefon şarj cihazı: 180 g, 85 puan
+- Powerbank: 250 g, 90 puan
+- Kulaklık: 80 g, 65 puan
+- Laptop şarj cihazı: 350 g, 75 puan
+- Tablet: 500 g, 70 puan
+- Tişört 1: 180 g, 55 puan
+- Tişört 2: 180 g, 50 puan
+- Şort: 220 g, 45 puan
+- İç çamaşırı seti: 250 g, 70 puan
+- Çorap seti: 120 g, 60 puan
+- Yağmurluk: 300 g, 65 puan
+- Terlik: 250 g, 35 puan
+- Diş fırçası ve macun: 130 g, 80 puan
+- Şampuan: 200 g, 45 puan
+- Deodorant: 150 g, 50 puan
+- Güneş kremi: 180 g, 60 puan
+- İlk yardım çantası: 220 g, 85 puan
+- Su matarası: 300 g, 65 puan
+- Not defteri: 180 g, 45 puan
+- Güneş gözlüğü: 90 g, 55 puan
+- Küçük havlu: 250 g, 40 puan
