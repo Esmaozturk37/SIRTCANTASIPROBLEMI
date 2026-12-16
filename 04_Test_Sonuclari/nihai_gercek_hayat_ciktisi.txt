@@ -1,0 +1,6 @@
+SEYAHAT ÇANTASI SEÇİM PROBLEMİ
+Kapasite: 5000 gram
+Seçenek sayısı: 30
+Greedy: puan=1580, ağırlık=4880 g
+DP optimum: puan=1585, ağırlık=4930 g
+Greedy sapması: %0.32
