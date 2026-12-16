@@ -42,6 +42,7 @@ def main(repeats=5):
     for data_type in ["iliskisiz", "guclu_iliskili"]:
         for name, function, sizes in plans:
             for n in sizes:
+                # Kapasite sabit ve veri aralığıyla uyumlu tutulur.
                 capacity = 250
                 times = []
                 for repeat in range(1, repeats + 1):

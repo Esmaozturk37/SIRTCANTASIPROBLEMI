@@ -1,4 +1,4 @@
-Komut: python -m unittest -v test_algorithms.py
+﻿Komut: python -m unittest -v test_algorithms.py
 
 test_greedy_counterexample ... ok
 test_known_example ... ok

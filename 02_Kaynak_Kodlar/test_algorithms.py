@@ -56,6 +56,7 @@ class KnapsackTests(unittest.TestCase):
                 greedy_value, sum(values[i] for i in greedy_items)
             )
 
+
     def test_memoization_handles_one_thousand_items(self):
         weights = [1] * 1000
         values = [1] * 1000
@@ -64,6 +65,9 @@ class KnapsackTests(unittest.TestCase):
         self.assertEqual(len(selected), 10)
 
     def test_greedy_counterexample(self):
+        # Greedy önce oranı 6 olan 1. nesneyi seçer.
+        # Bu seçimden sonra kalan kapasite, 3. nesneyi almaya yetmez.
+        # Optimal çözüm ise 2. ve 3. nesneleri birlikte seçer.
         weights = [10, 20, 30]
         values = [60, 100, 120]
         capacity = 50

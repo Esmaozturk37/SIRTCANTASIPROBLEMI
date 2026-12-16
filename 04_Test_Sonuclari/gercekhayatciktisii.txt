@@ -1,4 +1,4 @@
-0/1 SIRT ÇANTASI PROBLEMİ
+0/1 SIRT ÇANTASI  (knapsack) PROBLEMİ
 Kapasite: 5000 gram
 Seçenek sayısı: 30
 Greedy: puan=1580, ağırlık=4880 g

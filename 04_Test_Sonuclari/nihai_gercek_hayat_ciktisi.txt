@@ -1,4 +1,4 @@
-SEYAHAT ÇANTASI SEÇİM PROBLEMİ
+﻿SEYAHAT ÇANTASI SEÇİM PROBLEMİ
 Kapasite: 5000 gram
 Seçenek sayısı: 30
 Greedy: puan=1580, ağırlık=4880 g
