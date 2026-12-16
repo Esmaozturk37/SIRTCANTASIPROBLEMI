@@ -1,53 +1,164 @@
-# 0/1 Sırt Çantası Problemi – Algoritma Analizi
+# 🎒 0/1 Sırt Çantası Problemi
+### Algoritma Analizi ve Tasarımı • Python ile algoritma karşılaştırması
 
-**Ders:** Algoritma Analizi ve Tasarımı  
-**Öğrenci:** Esma Öztürk  
-**Öğrenci No:** 23360859021  
-**Programlama dili:** Python
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/Problem-0%2F1%20Knapsack-6A5ACD?style=for-the-badge" alt="0/1 Knapsack">
+  <img src="https://img.shields.io/badge/Status-Completed-2E8B57?style=for-the-badge" alt="Completed">
+</p>
 
-## Proje hakkında
+<p align="center">
+  <b>0/1 Sırt Çantası Problemini farklı algoritmalarla çöz, sonuçları test et ve performanslarını deneysel olarak karşılaştır.</b>
+</p>
 
-Bu projede 0/1 Sırt Çantası Problemi farklı algoritma yaklaşımlarıyla ele alınmış, algoritmaların doğruluğu ve çalışma süreleri deneysel olarak karşılaştırılmıştır.
+---
 
-## Klasörler
+## 📌 Proje hakkında
 
-- `02_Kaynak_Kodlar/`: Algoritmalar, testler ve deney betikleri.
-- `01_Rapor/`: Nihai raporun GitHub üzerinde okunabilir özeti.
-- `02_Kaynak_Kodlar/`: Algoritmalar, testler ve deney betikleri.
-- `03_Deneysel_Sonuclar/`: Deney sonuçlarının açıklaması ve gerçek hayat karşılaştırması.
-- `04_Test_Sonuclari/`: Test ve gerçek hayat örneği çıktıları.
-- `SIRTCANTASIPROBLEMI.zip`: Önceki teslim arşivi.
+Bu proje, **0/1 Sırt Çantası Problemi** için farklı algoritma tasarım yaklaşımlarını uygulamak ve bu yaklaşımların doğruluk ile çalışma sürelerini karşılaştırmak amacıyla hazırlanmıştır.
 
-**Not:** Biçimlendirilmiş Word raporu, Excel çalışma kitabı, grafik PNG dosyaları ve ham deney CSV'leri bu GitHub güncellemesinde henüz eklenmedi. Bunların ZIP tesliminden yerel Git deposuna aktarılıp ayrıca commit/push edilmesi gerekiyor.
+Problemde, belirli bir ağırlık kapasitesine sahip çantaya toplam ağırlık sınırını aşmadan en yüksek değeri sağlayacak eşyalar seçilir. Her eşya ya seçilir ya da seçilmez; yani bir eşya parçalı olarak alınamaz.
 
-## Kurulum
+Çalışmada teorik algoritma yaklaşımları Python ile uygulanmış; otomatik testler, deney betikleri, CSV çıktıları, Excel tablosu ve grafiklerle sonuçlar incelenmiştir.
 
-Python 3.10 veya üzeri gereklidir. Proje kök dizininde:
+## 🧠 İncelenen algoritmalar
+
+| Algoritma | Yaklaşım | Projedeki rolü |
+|---|---|---|
+| **Brute Force** | Tüm olasılıkları deneme | Küçük örneklerde temel karşılaştırma |
+| **Greedy** | Yerel olarak en iyi seçimi yapma | Hızlı sezgisel çözüm |
+| **Backtracking** | Uygun olmayan dalları eleme | Arama uzayını daraltma |
+| **Memoization** | Alt problem sonuçlarını saklama | Dinamik programlama |
+| **Tabulation** | Tabloyu alt problemlerden doldurma | Dinamik programlama |
+
+> **Önemli:** Greedy yaklaşımı her 0/1 sırt çantası örneğinde optimum sonucu garanti etmez. Bu nedenle sonuçları optimum çözüm üreten yöntemlerle karşılaştırılır.
+
+## 📊 Deneysel çalışma
+
+Deneylerde algoritmaların çalışma süreleri ve çözüm kalitesi farklı problem örnekleri üzerinden incelenir.
+
+- Güçlü ilişkili ve ilişkisiz veri kümeleri için deneyler yürütülür.
+- Greedy, Memoization ve Tabulation sonuçları karşılaştırılır.
+- Küçük problem boyutlarında Brute Force ve Backtracking süreleri ölçülür.
+- Deney çıktıları CSV dosyalarında saklanır.
+- Grafikler ve düzenlenmiş sonuç tablosu üzerinden karşılaştırma yapılır.
+
+### Grafiklerden örnek
+
+<p align="center">
+  <img src="03_Deneysel_Sonuclar/grafikler/iliskisiz_greedy.png" alt="İlişkisiz veri kümesinde Greedy deney grafiği" width="78%">
+</p>
+
+<p align="center">
+  <i>Diğer deney grafikleri 03_Deneysel_Sonuclar/grafikler klasöründe yer alır.</i>
+</p>
+
+## 🗂️ Proje yapısı
+
+```text
+SIRTCANTASIPROBLEMI/
+├── 01_Rapor/
+│   └── NİHAİRAPOR.docx
+├── 02_Kaynak_Kodlar/
+│   ├── algorithms.py
+│   ├── experiments.py
+│   ├── main.py
+│   ├── real_world.py
+│   ├── small_algorithm_benchmarks.py
+│   └── test_algorithms.py
+├── 03_Deneysel_Sonuclar/
+│   ├── CSVLER/
+│   ├── grafikler/
+│   └── DENEYSONUCLARIDZENLIGORUNUMTABLO.xlsx
+├── 04_Test_Sonuclari/
+├── README.md
+└── requirements.txt
+```
+
+## ⚙️ Kurulum
+
+**Gereksinimler:** Python 3.10 veya üzeri.
+
+Depoyu bilgisayarına klonla:
+
+```bash
+git clone https://github.com/Esmaozturk37/SIRTCANTASIPROBLEMI.git
+cd SIRTCANTASIPROBLEMI
+```
+
+Gerekli Python paketlerini yükle:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-## Çalıştırma
+## ▶️ Çalıştırma
+
+Ana proje örneklerini çalıştırmak için:
 
 ```bash
 cd 02_Kaynak_Kodlar
 python main.py
+```
+
+Otomatik testleri çalıştır:
+
+```bash
 python -m unittest -v test_algorithms.py
+```
+
+Gerçek hayat senaryosunu çalıştır:
+
+```bash
 python real_world.py
+```
+
+Küçük algoritma karşılaştırmasını çalıştır:
+
+```bash
 python small_algorithm_benchmarks.py
+```
+
+Deneyleri çalıştır:
+
+```bash
 python experiments.py
 ```
 
-Hızlı deney kontrolü için `python experiments.py --quick` kullanılabilir.
+Daha kısa bir deney kontrolü için:
 
-## Deney kapsamı
+```bash
+python experiments.py --quick
+```
 
-- Büyük deneylerde Greedy, Memoization ve Tabulation yaklaşımları karşılaştırılır.
-- Küçük deneylerde Brute Force ve Backtracking süreleri ölçülür.
-- Otomatik testlerde rastgele örnekler üzerinden algoritmaların sonuçları kontrol edilir.
-- Gerçek hayat örneğinde seyahat çantası için eşya seçimi yapılır.
+## 📁 Rapor ve sonuç dosyaları
 
-## Akademik dürüstlük
+- 📄 [Nihai proje raporu (Word)](01_Rapor/N%C4%B0HA%C4%B0RAPOR.docx)
+- 📊 [Deney sonuçları tablosu (Excel)](03_Deneysel_Sonuclar/DENEYSONUCLARIDZENLIGORUNUMTABLO.xlsx)
+- 🧾 [CSV deney verileri](03_Deneysel_Sonuclar/CSVLER/)
+- 📈 [Deney grafikleri](03_Deneysel_Sonuclar/grafikler/)
+- 🧪 [Test ve çalışma çıktıları](04_Test_Sonuclari/)
 
-Üretken yapay zekâ desteği planlama, hata ayıklama ve açıklamaların gözden geçirilmesi aşamalarında kullanılmış; proje çıktıları çalışma ortamında kontrol edilmiştir.
+## 🎥 Proje videosu
+
+[Proje videosunu YouTube üzerinden izle](https://youtu.be/0Y0lB1ZXfVE)
+
+## 👩‍💻 Proje bilgileri
+
+| | |
+|---|---|
+| **Ders** | Algoritma Analizi ve Tasarımı |
+| **Proje** | 0/1 Sırt Çantası Problemi |
+| **Öğrenci** | Esma Öztürk |
+| **Öğrenci numarası** | 23360859021 |
+| **Programlama dili** | Python |
+
+## 🤝 Akademik dürüstlük
+
+Üretken yapay zekâ desteği planlama, hata ayıklama ve açıklamaların gözden geçirilmesi aşamalarında kullanılmıştır. Proje kodları ve elde edilen çıktılar çalışma ortamında kontrol edilmiştir.
+
+---
+
+<p align="center">
+  <b>Algoritmaların yalnızca nasıl çalıştığını değil, farklı koşullarda nasıl performans gösterdiğini de incelemek için hazırlandı. 🎒</b>
+</p>
