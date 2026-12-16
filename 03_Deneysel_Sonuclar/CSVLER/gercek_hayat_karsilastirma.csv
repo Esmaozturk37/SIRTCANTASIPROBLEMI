@@ -1,0 +1,3 @@
+Yöntem;Toplam fayda puanı;Toplam ağırlık;Kapasite
+Greedy;1580;4880 g;5000 g
+Tabulation (optimum);1585;4930 g;5000 g
